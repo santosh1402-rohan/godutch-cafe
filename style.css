@@ -1,0 +1,185 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f8f5f2;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:#3e2723;
+    color:#fff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.hero{
+    padding:110px 8% 40px;
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+.hero img{
+    width:50%;
+    max-height:500px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.hero h1{
+    font-size:48px;
+    color:#3e2723;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#555;
+}
+
+.btn{
+    display:inline-block;
+    background:#ff9800;
+    color:#fff;
+    padding:12px 24px;
+    text-decoration:none;
+    border-radius:25px;
+    margin-top:20px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e68900;
+}
+
+section{
+    padding:60px 8%;
+}
+
+h2{
+    text-align:center;
+    color:#a12f1b;
+    margin-bottom:30px;
+}
+
+.menu-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#e02424;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.review-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.review{
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+form input,
+form textarea{
+    margin-bottom:15px;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+form button{
+    padding:12px;
+    background:#ff9800;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+footer{
+    background:#3e2723;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:10px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero img{
+        width: 500px;
+        height: 1.2;
+    }
+
+    .hero h1{
+        font: size 52px;px;
+    }
+
+    .hero p{
+        font: size 22px;px;
+    }
+}
